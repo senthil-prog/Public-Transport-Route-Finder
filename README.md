@@ -14,3 +14,9 @@ A public transport route finder website for Mangaluru.
 - JavaScript
 - Leaflet
 - OpenStreetMap
+## 👥 Team Members
+
+| Name | Role |
+|---|---|
+| Your Name | Team Leader |
+| Bhavish | Team Member |
