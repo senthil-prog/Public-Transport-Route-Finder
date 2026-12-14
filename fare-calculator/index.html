@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Fare Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bus Fare Calculator</h1>
+        <p>Calculate your estimated journey fare in Mangaluru</p>
+
+        <div class="form-box">
+            <label>Starting Location</label>
+            <input type="text" id="from" placeholder="Enter starting location">
+
+            <label>Destination</label>
+            <input type="text" id="to" placeholder="Enter destination">
+
+            <button onclick="calculateFare()">Calculate Fare</button>
+        </div>
+
+        <div id="result" class="result">
+            <h2>Journey Details</h2>
+            <p id="route"></p>
+            <p id="distance"></p>
+            <p id="time"></p>
+            <h3 id="fare"></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
