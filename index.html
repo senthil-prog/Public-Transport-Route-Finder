@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mangaluru Transit Finder</title>
+
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">🚌 Mangaluru Transit Finder</div>
+    <p>Find your journey. Travel smarter.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="search-card">
+      <h1>Find Your Bus Route</h1>
+      <p class="subtitle">
+        Enter your starting point and destination.
+      </p>
+
+      <form id="routeForm">
+
+        <label for="source">Starting Location</label>
+        <input
+          type="text"
+          id="source"
+          list="locations"
+          placeholder="Example: Statebank"
+          required
+        >
+
+        <label for="destination">Destination</label>
+        <input
+          type="text"
+          id="destination"
+          list="locations"
+          placeholder="Example: Surathkal"
+          required
+        >
+
+        <datalist id="locations"></datalist>
+
+        <button type="submit">Search Routes</button>
+
+      </form>
+    </section>
+
+    <section id="results" class="results">
+      <h2>Journey Details</h2>
+      <p id="message">
+        Search for a route to see available buses.
+      </p>
+      <div id="routeList"></div>
+    </section>
+
+    <section class="map-card">
+      <h2>Route Map</h2>
+      <div id="map"></div>
+      <p class="map-note">
+        Map data © OpenStreetMap contributors.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Mangaluru Transit Finder | Student Project</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="routes.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
