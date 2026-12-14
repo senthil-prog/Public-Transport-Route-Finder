@@ -18,5 +18,5 @@ A public transport route finder website for Mangaluru.
 
 | Name | Role |
 |---|---|
-| Your Name | Team Leader |
+| Chaithanya Y S | Team Leader |
 | Bhavish | Team Member |
